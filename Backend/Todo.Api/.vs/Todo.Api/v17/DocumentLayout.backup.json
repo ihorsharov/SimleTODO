@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|d:\\work\\simpletodo\\backend\\todo.api\\data\\mutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|solutionrelative:data\\mutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|d:\\work\\simpletodo\\backend\\todo.api\\data\\query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|solutionrelative:data\\query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|d:\\work\\simpletodo\\backend\\todo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|d:\\work\\simpletodo\\backend\\todo.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|d:\\work\\simpletodo\\backend\\todo.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|d:\\work\\simpletodo\\backend\\todo.api\\models\\tasksdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|solutionrelative:models\\tasksdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|d:\\work\\simpletodo\\backend\\todo.api\\models\\taskmodelstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|solutionrelative:models\\taskmodelstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|d:\\work\\simpletodo\\backend\\todo.api\\models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0E4CE9-70FE-41F2-84DE-25A602BBDD5E}|Todo.Api.csproj|solutionrelative:models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Query.cs",
+              "DocumentMoniker": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Data\\Query.cs",
+              "RelativeDocumentMoniker": "Data\\Query.cs",
+              "ToolTip": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Data\\Query.cs",
+              "RelativeToolTip": "Data\\Query.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:30:28.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-08T13:32:57.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T13:32:47.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-08T13:31:33.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TasksDbContext.cs",
+              "DocumentMoniker": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Models\\TasksDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\TasksDbContext.cs",
+              "ToolTip": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Models\\TasksDbContext.cs",
+              "RelativeToolTip": "Models\\TasksDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T13:28:50.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskModelStatus.cs",
+              "DocumentMoniker": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Models\\TaskModelStatus.cs",
+              "RelativeDocumentMoniker": "Models\\TaskModelStatus.cs",
+              "ToolTip": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Models\\TaskModelStatus.cs",
+              "RelativeToolTip": "Models\\TaskModelStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T13:28:48.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskModel.cs",
+              "DocumentMoniker": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Models\\TaskModel.cs",
+              "RelativeDocumentMoniker": "Models\\TaskModel.cs",
+              "ToolTip": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Models\\TaskModel.cs",
+              "RelativeToolTip": "Models\\TaskModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T13:28:44.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Mutation.cs",
+              "DocumentMoniker": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Data\\Mutation.cs",
+              "RelativeDocumentMoniker": "Data\\Mutation.cs",
+              "ToolTip": "D:\\work\\SimpleTODO\\Backend\\Todo.Api\\Data\\Mutation.cs",
+              "RelativeToolTip": "Data\\Mutation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T13:28:42.524Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
